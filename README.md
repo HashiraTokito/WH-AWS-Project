@@ -94,4 +94,6 @@ Based on recent **arXiv, EuroSys, and database/AI systems research papers**, her
 | **2. AlgoPulse** | High | **Very High** (DSA + Guardrails) | **Highest** | **< \$2** |
 | **3. QueryForge AI** | Very High | **Very High** (DBMS + Systems) | High | **< \$1** |
 | **4. NihonLens** | **Highest** | High (Multimodal AWS Polly) | High | **< \$2** |
-| **5
+| **5. EdgeGuard** |	**High** |	**High (IoT + ML + Cloud)** |	**Medium-High**	| **< $2** |
+
+AWS Student Credits Golden Rule: Stick to serverless pay-per-use services (Amplify, API Gateway, Lambda, DynamoDB On-Demand, S3, Polly, and Bedrock with lightweight models like Amazon Nova Lite or Claude 3.5 Haiku). Avoid leaving EC2/RDS/SageMaker instances running 24/7, and your entire hackathon will cost under $2 of your credits!
